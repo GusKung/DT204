@@ -1,0 +1,117 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="04w9tDWthsV2w5FZMg2b">
+    <mxGraphModel dx="1836" dy="2109" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <UserObject label="" mermaidData="{&#xa;  &quot;data&quot;: &quot;flowchart LR\n  Staff[\&quot;พนักงาน\&quot;]\n  Manager[\&quot;ผู้จัดการ\&quot;]\n  subgraph System[\&quot;ระบบจัดการสถานะห้องพัก\&quot;]\n    UC1([\&quot;Login เข้าสู่ระบบ\&quot;])\n    UC2([\&quot;ดูสถานะแต่ละห้องได้\&quot;])\n    UC3([\&quot;อัพเดทสถานะห้องและบันทึกเวลา Check in / Out และข้อมูลลูกค้า\&quot;])\n    UC4([\&quot;ชำระยอดค่าห้อง\&quot;])\n    UC5([\&quot;เพิ่ม / ลบ Account ผู้ใช้\&quot;])\n    UC6([\&quot;เพิ่ม / ลบ / แก้ไขค่าห้อง\&quot;])\n  end\n  Staff --&gt; UC1\n  Staff --&gt; UC2\n  Staff --&gt; UC3\n  Staff --&gt; UC4\n  Manager --&gt; UC1\n  Manager --&gt; UC5\n  Manager --&gt; UC6\n  Manager --&gt; UC2&quot;,&#xa;  &quot;config&quot;: null,&#xa;  &quot;version&quot;: &quot;12&quot;&#xa;}" id="UT3P9e8m7NOJ9wEIUMNY-1">
+          <mxCell connectable="0" parent="1" style="group;transparentBounds=1;editIcon=1;lockedGroup=0;groupPadding=10;" vertex="1">
+            <mxGeometry as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="UT3P9e8m7NOJ9wEIUMNY-20" edge="1" parent="UT3P9e8m7NOJ9wEIUMNY-1" source="UT3P9e8m7NOJ9wEIUMNY-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="UT3P9e8m7NOJ9wEIUMNY-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <UserObject label="พนักงาน" mermaidId="n:Staff" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="พนักงาน" id="UT3P9e8m7NOJ9wEIUMNY-9">
+          <mxCell parent="UT3P9e8m7NOJ9wEIUMNY-1" style="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="45" width="152" x="10" y="401" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="ผู้จัดการ" mermaidId="n:Manager" mermaidBaseStyle="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="ผู้จัดการ" id="UT3P9e8m7NOJ9wEIUMNY-10">
+          <mxCell parent="UT3P9e8m7NOJ9wEIUMNY-1" style="html=1;whiteSpace=wrap;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="45" width="152" x="10" y="96" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="UT3P9e8m7NOJ9wEIUMNY-33" edge="1" parent="UT3P9e8m7NOJ9wEIUMNY-1" source="UT3P9e8m7NOJ9wEIUMNY-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="UT3P9e8m7NOJ9wEIUMNY-32">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <UserObject label="Login เข้าสู่ระบบ" mermaidId="n:UC1" mermaidBaseStyle="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="Login เข้าสู่ระบบ" id="UT3P9e8m7NOJ9wEIUMNY-3">
+          <mxCell parent="UT3P9e8m7NOJ9wEIUMNY-1" style="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="45" width="171" x="280" y="260" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="UT3P9e8m7NOJ9wEIUMNY-21" edge="1" parent="UT3P9e8m7NOJ9wEIUMNY-1" source="UT3P9e8m7NOJ9wEIUMNY-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.462;entryY=0;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="UT3P9e8m7NOJ9wEIUMNY-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="UT3P9e8m7NOJ9wEIUMNY-38" edge="1" parent="UT3P9e8m7NOJ9wEIUMNY-1" source="UT3P9e8m7NOJ9wEIUMNY-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="UT3P9e8m7NOJ9wEIUMNY-40">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="695.3333333333335" y="490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UT3P9e8m7NOJ9wEIUMNY-47" connectable="0" parent="UT3P9e8m7NOJ9wEIUMNY-38" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=16;fontStyle=0" value="ไม่มีสิทธิ์" vertex="1">
+          <mxGeometry relative="1" x="-0.1716" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UT3P9e8m7NOJ9wEIUMNY-32" parent="UT3P9e8m7NOJ9wEIUMNY-1" style="rhombus;whiteSpace=wrap;html=1;shapeInside=1;" value="&amp;nbsp;ตรวจสอบสิทธ์" vertex="1">
+          <mxGeometry height="160" width="171" x="610" y="202.5" as="geometry" />
+        </mxCell>
+        <UserObject label="เพิ่ม / ลบ Account ผู้ใช้" mermaidId="n:UC5" mermaidBaseStyle="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="เพิ่ม / ลบ Account ผู้ใช้" id="UT3P9e8m7NOJ9wEIUMNY-7">
+          <mxCell parent="UT3P9e8m7NOJ9wEIUMNY-1" style="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;labelWidth=120;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="67" width="182.75257731958763" x="1099.99793814433" y="-65.5" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="เพิ่ม / ลบ / แก้ไขค่าห้อง" mermaidId="n:UC6" mermaidBaseStyle="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="เพิ่ม / ลบ / แก้ไขค่าห้อง" id="UT3P9e8m7NOJ9wEIUMNY-8">
+          <mxCell parent="UT3P9e8m7NOJ9wEIUMNY-1" style="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;labelWidth=120;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="67" width="182.75257731958763" x="1319.99793814433" y="1.5" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="ดูสถานะแต่ละห้องได้" mermaidId="n:UC2" mermaidBaseStyle="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="ดูสถานะแต่ละห้องได้" id="UT3P9e8m7NOJ9wEIUMNY-4">
+          <mxCell parent="UT3P9e8m7NOJ9wEIUMNY-1" style="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="45" width="182.75257731958763" x="959.99793814433" y="141" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="ชำระยอดค่าห้อง" mermaidId="n:UC4" mermaidBaseStyle="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="ชำระยอดค่าห้อง" id="UT3P9e8m7NOJ9wEIUMNY-6">
+          <mxCell parent="UT3P9e8m7NOJ9wEIUMNY-1" style="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="45" width="152" x="890" y="240" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <UserObject label="อัพเดทสถานะห้องและบันทึกเวลา Check in / Out และข้อมูลลูกค้า" mermaidId="n:UC3" mermaidBaseStyle="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;" mermaidBaseValue="อัพเดทสถานะห้องและบันทึกเวลา Check in / Out และข้อมูลลูกค้า" id="UT3P9e8m7NOJ9wEIUMNY-5">
+          <mxCell parent="UT3P9e8m7NOJ9wEIUMNY-1" style="html=1;rounded=1;whiteSpace=wrap;arcSize=50;strokeWidth=2;fillColor=#ffffff;strokeColor=#28253D;fontColor=#28253D;fontFamily=Recursive;fontSize=14;shadow=1;shadowColor=#000000;shadowOffsetX=4;shadowOffsetY=4;shadowBlur=0;shadowOpacity=6;labelWidth=120;fontSource=https%3A%2F%2Ffonts.googleapis.com%2Fcss%3Ffamily%3DRecursive;" vertex="1">
+            <mxGeometry height="108" width="182.75257731958763" x="1589.99793814433" y="340" as="geometry" />
+          </mxCell>
+        </UserObject>
+        <mxCell id="UT3P9e8m7NOJ9wEIUMNY-37" edge="1" parent="UT3P9e8m7NOJ9wEIUMNY-1" source="UT3P9e8m7NOJ9wEIUMNY-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="UT3P9e8m7NOJ9wEIUMNY-7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="UT3P9e8m7NOJ9wEIUMNY-44" edge="1" parent="UT3P9e8m7NOJ9wEIUMNY-1" source="UT3P9e8m7NOJ9wEIUMNY-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="UT3P9e8m7NOJ9wEIUMNY-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="UT3P9e8m7NOJ9wEIUMNY-49" edge="1" parent="UT3P9e8m7NOJ9wEIUMNY-1" source="UT3P9e8m7NOJ9wEIUMNY-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.25;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="UT3P9e8m7NOJ9wEIUMNY-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="UT3P9e8m7NOJ9wEIUMNY-50" edge="1" parent="UT3P9e8m7NOJ9wEIUMNY-1" source="UT3P9e8m7NOJ9wEIUMNY-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="UT3P9e8m7NOJ9wEIUMNY-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="UT3P9e8m7NOJ9wEIUMNY-51" edge="1" parent="UT3P9e8m7NOJ9wEIUMNY-1" source="UT3P9e8m7NOJ9wEIUMNY-35" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.75;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="UT3P9e8m7NOJ9wEIUMNY-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="UT3P9e8m7NOJ9wEIUMNY-35" parent="UT3P9e8m7NOJ9wEIUMNY-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="680.5" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="UT3P9e8m7NOJ9wEIUMNY-34" edge="1" parent="UT3P9e8m7NOJ9wEIUMNY-1" source="UT3P9e8m7NOJ9wEIUMNY-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="UT3P9e8m7NOJ9wEIUMNY-35">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="695.5" y="10" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UT3P9e8m7NOJ9wEIUMNY-48" connectable="0" parent="UT3P9e8m7NOJ9wEIUMNY-34" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=fontFamily,fontColor,fontStyle,textOpacity,labelBorderColor,labelBorderWidth,labelBackgroundColor,defaultLabelBackgroundColor,labelPadding;defaultLabelBackgroundColor=page;labelPadding=0 4;fontSize=16;" value="มีสิทธิ์" vertex="1">
+          <mxGeometry relative="1" x="0.1322" y="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="UT3P9e8m7NOJ9wEIUMNY-41" edge="1" parent="UT3P9e8m7NOJ9wEIUMNY-1" source="UT3P9e8m7NOJ9wEIUMNY-40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="UT3P9e8m7NOJ9wEIUMNY-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="UT3P9e8m7NOJ9wEIUMNY-42" edge="1" parent="UT3P9e8m7NOJ9wEIUMNY-1" source="UT3P9e8m7NOJ9wEIUMNY-40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="UT3P9e8m7NOJ9wEIUMNY-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="UT3P9e8m7NOJ9wEIUMNY-43" edge="1" parent="UT3P9e8m7NOJ9wEIUMNY-1" source="UT3P9e8m7NOJ9wEIUMNY-40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="UT3P9e8m7NOJ9wEIUMNY-5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="UT3P9e8m7NOJ9wEIUMNY-40" parent="UT3P9e8m7NOJ9wEIUMNY-1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="680.5" y="480" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
