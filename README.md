@@ -15,9 +15,9 @@
 ## การวิเคราห์ระบบงาน กลางภาค 2/69
 
 ## เอกสารการวิเคราะห์และออกแบบระบบ (Documentation)
-* [1. Problem Statement และคำถามชวนคิด](docs/problem_statement.md)
-* [2. Actor และ Use Case](docs/actor_usecase.md)
-* [3. Use Case Diagram](docs/usecase_diagram.png)
-* [4. Candidate Classes](docs/candidate_classes.md)
-[](docs/img.png)
+* [1. Problem Statement และคำถามชวนคิด](./Test_DT204/docs/problem_statement.md)
+* [2. Actor และ Use Case](./Test_DT204/docs/actor_usecase.md)
+* [3. Use Case Diagram](./Test_DT204/docs/usecase_diagram.png)
+* [4. Candidate Classes](./Test_DT204/docs/candidate_classes.md)
+[](./Test_DT204/docs/img.png)
 
