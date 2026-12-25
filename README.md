@@ -19,5 +19,5 @@
 * [2. Actor และ Use Case](./Test_DT204/docs/actor_usecase.md)
 * [3. Use Case Diagram](./Test_DT204/docs/usecase_diagram.png)
 * [4. Candidate Classes](./Test_DT204/docs/candidate_classes.md)
-[](./Test_DT204/docs/img.png)
+![รูป](./Test_DT204/docs/img.png)
 
