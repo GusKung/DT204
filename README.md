@@ -1,1 +1,23 @@
-[File](https://docs.google.com/document/d/1FLyYG9UQdxabPpNpOQBIuDb4jVTbjrMt/edit?usp=sharing&ouid=102468659466811611916&rtpof=true&sd=true)
+# Smart Coffee Sales
+
+
+**ระบบแนะนำโทรศัพท์มือถือให้เหมาะกับลูกค้า**
+ระบบสำหรับร้านขายโทรศัพท์มือถือ เพื่อช่วยจัดเก็บและตรวจสอบความถูกต้องของข้อมูลสินค้า คัดกรองและแนะนำรุ่นโทรศัพท์ที่ตรงกับงบประมาณและความต้องการของลูกค้า เปรียบเทียบคุณสมบัติสินค้า บันทึกผลการแนะนำ รวมถึงแสดงผลและส่งออกรายงานความสนใจของลูกค้า
+
+## รายวิชา DT204
+
+การเขียนโปรแกรมเชิงอ็อบเจกต์
+
+## สมาชิกกลุ่ม
+1. รหัานักศึกษา 6920204009 ชื่อ นาย อำนาจ อุ่นเจริญ
+2. รหัานักศึกษา 6910204006 ชื่อ นาย ณรงชัย สุภารักษ์
+
+## การวิเคราห์ระบบงาน กลางภาค 2/69
+
+## เอกสารการวิเคราะห์และออกแบบระบบ (Documentation)
+* [1. Problem Statement และคำถามชวนคิด](docs/problem_statement.md)
+* [2. Actor และ Use Case](docs/actor_usecase.md)
+* [3. Use Case Diagram](docs/usecase_diagram.png)
+* [4. Candidate Classes](docs/candidate_classes.md)
+[](docs/img.png)
+
